@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi there! I’m an enthusiastic data science student with a deep interest in leveraging data to create intelligent solutions. I’m currently honing my skills in Data Engineering, Data analysis, and Software engineering, and I'm always eager to take on new challenges in the tech world.<br><br>🌱 What I'm Learning:<br><br>-> Data Analysis<br>-> Data Engineering<br>-> SQL Data Warehouse<br>-> Python, Pandas/Numpy, TensorFlow, and PyTorch
+👋 Hi there! I’m an enthusiastic data science student with a deep interest in leveraging data to create intelligent solutions. I’m currently honing my skills in Data Engineering, Data analysis, and Software engineering, and I'm always eager to take on new challenges in the tech world.<br><br>🌱 What I'm Learning:<br><br>-> Data Analysis<br>-> Data Engineering<br>-> SQL Data Warehouse<br>-> Python, Pandas/Numpy, TensorFlow, and PyTorch<br>-> Databricks
 
 
 ## 🌐 Socials:
